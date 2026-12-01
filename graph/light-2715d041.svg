@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="889 contributions in the last year: 433 personal, 456 work">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="891 contributions in the last year: 435 personal, 456 work">
 <style>svg{--t1:#1f2328;--t2:#59636e;--personal:#e16f24;--work:#0969da;--l0:#eff2f5;--l1:#aceebb;--l2:#4ac26b;--l3:#2da44e;--l4:#116329}
 text{font:10px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--t2)}
 .big{font-size:30px;font-weight:600;fill:var(--t1)}
@@ -8,13 +8,13 @@ text{font:10px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-
 .p{fill:var(--personal)}.w{fill:var(--work)}
 </style>
 <text class="cap" x="0" y="14">Contributions in the last year · personal + work</text>
-<text class="big" x="0" y="50">889</text>
+<text class="big" x="0" y="50">891</text>
 <rect x="800" y="5" width="10" height="10" rx="2" class="w"/>
 <text class="cap" x="816" y="14">Work</text>
 <text class="num" x="800" y="46">456</text>
 <rect x="680" y="5" width="10" height="10" rx="2" class="p"/>
 <text class="cap" x="696" y="14">Personal</text>
-<text class="num" x="680" y="46">433</text>
+<text class="num" x="680" y="46">435</text>
 <text x="32.0" y="84">Nov</text>
 <text x="113.9" y="84">Jan</text>
 <text x="179.4" y="84">Feb</text>
@@ -396,6 +396,7 @@ text{font:10px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-
 <rect x="867.2" y="190.3" width="13.4" height="13.4" rx="2" class="l0"><title>Nov 28, 2026: 0 contributions (personal 0, work 0)</title></rect>
 <rect x="883.6" y="92.0" width="13.4" height="13.4" rx="2" class="l0"><title>Nov 29, 2026: 0 contributions (personal 0, work 0)</title></rect>
 <rect x="883.6" y="108.4" width="13.4" height="13.4" rx="2" class="l0"><title>Nov 30, 2026: 0 contributions (personal 0, work 0)</title></rect>
+<rect x="883.6" y="124.8" width="13.4" height="13.4" rx="2" class="l1"><title>Dec 1, 2026: 2 contributions (personal 2, work 0)</title></rect>
 <text x="0" y="233.6">174</text>
 <text x="0" y="269.6">0</text>
 <text x="0" y="251.6" class="cap">/wk</text>
@@ -595,8 +596,9 @@ text{font:10px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-
 <rect x="867.2" y="225.6" width="13.4" height="44" fill="none" pointer-events="all"/>
 <rect x="867.2" y="266.9" width="13.4" height="2.8" rx="1.5" class="p"/>
 </g>
-<g><title>Week of Nov 29: personal 0, work 0</title>
+<g><title>Week of Nov 29: personal 2, work 0</title>
 <rect x="883.6" y="225.6" width="13.4" height="44" fill="none" pointer-events="all"/>
+<rect x="883.6" y="267.6" width="13.4" height="2.0" rx="1.5" class="p"/>
 </g>
 <rect x="32" y="284.64150943396226" width="10" height="10" rx="2" class="p"/>
 <text x="47" y="293.64150943396226">Personal</text>
